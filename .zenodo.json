@@ -1,0 +1,9 @@
+{
+  "title": "Numerical approach on Collatz conjecture: Lean formalization and verification scripts",
+  "upload_type": "software",
+  "description": "Lean 4 formalization (Mathlib) of basic lemmas and Python scripts reproducing all tables, figures and finite computations of the revised preprint 'Numerical approach on Collatz conjecture' (Preprints 202404.1570).",
+  "creators": [{"name": "Lee, Youngik", "affiliation": "Brown University", "orcid": "0000-0002-8993-7726"}],
+  "license": "MIT",
+  "keywords": ["Collatz conjecture", "3x+1 problem", "Lean 4", "Mathlib", "formal verification"],
+  "related_identifiers": [{"identifier": "10.20944/preprints202404.1570", "relation": "isSupplementTo", "scheme": "doi"}]
+}

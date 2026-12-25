@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the paper and this archive."
+title: "Numerical approach on Collatz conjecture: Lean formalization and verification scripts"
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+authors:
+  - family-names: Lee
+    given-names: Youngik
+    orcid: "https://orcid.org/0000-0002-8993-7726"
+    affiliation: "Brown University"
+    email: "youngik_lee@alumni.brown.edu"
+preferred-citation:
+  type: article
+  title: "Numerical approach on Collatz conjecture"
+  authors:
+    - family-names: Lee
+      given-names: Youngik
+      orcid: "https://orcid.org/0000-0002-8993-7726"
+  doi: "10.20944/preprints202404.1570"
+  journal: "Preprints"
+  year: 2026
