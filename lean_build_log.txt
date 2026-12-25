@@ -1,0 +1,22 @@
+C:/Users/UserK/Desktop/증명/projects/collatz/zenodo_bundle/lean/CollatzLeeExt.lean:108:38: warning: Variable name `hx` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+C:/Users/UserK/Desktop/증명/projects/collatz/zenodo_bundle/lean/CollatzLeeExt.lean:390:39: warning: Variable name `hb` is not explicitly referenced.
+
+The binding can be removed (if unused) or named `_` (if used implicitly).
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'CollatzLee.one_block_cycle_trivial' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CollatzLee.keyCheck_range._native.native_decide.ax_1_1]
+'CollatzLee.one_block_cycle_trivial_of_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound,
+ CollatzLee.keyCheck_range._native.native_decide.ax_1_1]
+'CollatzLee.orderOf_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzLee.inherit_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CollatzLee.pred_odd_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0
