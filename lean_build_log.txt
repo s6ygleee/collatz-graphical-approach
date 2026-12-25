@@ -1,9 +1,9 @@
-C:/Users/UserK/Desktop/증명/projects/collatz/zenodo_bundle/lean/CollatzLeeExt.lean:108:38: warning: Variable name `hx` is not explicitly referenced.
+CollatzLee.lean:108:38: warning: Variable name `hx` is not explicitly referenced.
 
 The binding can be removed (if unused) or named `_` (if used implicitly).
 
 Note: This linter can be disabled with `set_option linter.unusedVariables false`
-C:/Users/UserK/Desktop/증명/projects/collatz/zenodo_bundle/lean/CollatzLeeExt.lean:390:39: warning: Variable name `hb` is not explicitly referenced.
+CollatzLee.lean:390:39: warning: Variable name `hb` is not explicitly referenced.
 
 The binding can be removed (if unused) or named `_` (if used implicitly).
 
