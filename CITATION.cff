@@ -4,6 +4,8 @@ title: "Numerical approach on Collatz conjecture: Lean formalization and verific
 version: 1.0.0
 date-released: 2026-12-26
 license: MIT
+doi: "10.5281/zenodo.25634120"
+repository-code: "https://github.com/s6ygleee/collatz-graphical-approach"
 authors:
   - family-names: Lee
     given-names: Youngik

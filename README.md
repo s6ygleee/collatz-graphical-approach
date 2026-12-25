@@ -1,5 +1,7 @@
 # Numerical approach on Collatz conjecture: Lean formalization and verification scripts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25634120.svg)](https://doi.org/10.5281/zenodo.25634120)
+
 Companion material for
 
 > Youngik Lee, *Numerical approach on Collatz conjecture*, Preprints 202404.1570 (revised version, 2026),
@@ -52,4 +54,5 @@ Code: MIT (see `LICENSE`). Manuscript in `paper/`: CC BY 4.0.
 
 ## Citation
 
-See `CITATION.cff`.
+Archive: Y. Lee, *Numerical approach on Collatz conjecture: Lean formalization and verification scripts*,
+version 1.0.0, Zenodo (2026), doi:10.5281/zenodo.25634120. See also `CITATION.cff`.
